@@ -1,0 +1,40 @@
+GET HTTP://localhost:3000/todos
+
+###
+
+GET HTTP://localhost:3000/todos/7
+
+###
+
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{
+    "tittle": "new slide"
+    
+}
+
+###
+
+PATCH  HTTP://localhost:3000/todos/2
+Content-Type: application/json 
+
+{
+    "completed" : true
+}
+
+
+###
+
+DELETE http://localhost:3000/todos/3
+
+###
+ 
+put http://localhost:3000/todos/5
+Content-Type: application/json
+
+{
+    "title": "It's weekend",
+    "completed": "true"
+
+}
